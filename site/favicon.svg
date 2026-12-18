@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="7" fill="#ffffff" stroke="#d0d0d0"/>
+  <path d="M0 16h32v9a7 7 0 0 1-7 7H7a7 7 0 0 1-7-7z" fill="#DC143C"/>
+  <text x="16" y="13.5" text-anchor="middle"
+        font-family="-apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif"
+        font-size="10" font-weight="700" fill="#DC143C">PL</text>
+</svg>
